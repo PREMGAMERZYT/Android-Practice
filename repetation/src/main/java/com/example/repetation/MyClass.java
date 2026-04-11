@@ -7,7 +7,8 @@ public class MyClass {
         int a = 4;
         int b = 4;
         int c = a + b;
-
+        boolean Istrue = true;
+        System.out.println(Istrue);
         System.out.println(name);
         System.out.println(a);
         System.out.println(b);
