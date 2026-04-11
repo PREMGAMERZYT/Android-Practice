@@ -73,22 +73,38 @@ public class MyClass {
 
         //logical operators
 
-        int marks1 = 30;
+//        int marks1 = 30;
+//
+//        if (marks1 >= 100) {
+//            System.out.println("Excelent");
+//        }else if (marks1 >= 90 && marks1 <100) {
+//            System.out.println("Very Good");
+//        }else if (marks1 >= 70 && marks1 <90) {
+//            System.out.println("Good");
+//        }else if (marks1 >= 50 && marks1 <70) {
+//            System.out.println("Imporve");
+//        }else if (marks1 >= 35 && marks1 <50) {
+//            System.out.println("Just Pass");
+//        }else  {
+//            System.out.println("Fail Better Luck Next Time");
+//        }
 
-        if (marks1 >= 100) {
-            System.out.println("Excelent");
-        }else if (marks1 >= 90 && marks1 <100) {
-            System.out.println("Very Good");
-        }else if (marks1 >= 70 && marks1 <90) {
-            System.out.println("Good");
-        }else if (marks1 >= 50 && marks1 <70) {
-            System.out.println("Imporve");
-        }else if (marks1 >= 35 && marks1 <50) {
-            System.out.println("Just Pass");
-        }else  {
-            System.out.println("Fail Better Luck Next Time");
-        }
+        //uneary operators
 
+        //example (a++,a--)
+
+        /*umeary operator means icremanting or decriment the value of variable by one for example :
+            int a = 100;
+            and if you write a++
+            the then the value of a will be 101
+            same if u write a--
+            then the value of a will be 99
+
+        */
+
+        int a = 100;
+        System.out.println(a++);
+        System.out.println(a--);
 
     }
 }
