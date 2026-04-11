@@ -24,3 +24,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "Practice"
 include(":app")
+include(":javarefersher")
+include(":repetation")
