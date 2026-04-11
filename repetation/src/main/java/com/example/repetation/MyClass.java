@@ -102,9 +102,28 @@ public class MyClass {
 
         */
 
-        int a = 100;
-        System.out.println(a++);
-        System.out.println(a--);
+//        int a = 100;
+//        System.out.println(a++);
+//        System.out.println(a--);
 
+
+        //bit vice opeartors
+
+        //example = (~,<<,&,|)
+        /*
+        Bitwise operators in Java are used to perform operations directly on the binary
+        representations (bits) of integer data types, such as byte, short, int, long, and
+        char. Instead of treating values as whole numbers, these operators manipulate
+        individual 0s and 1s, making them highly efficient for low-level system programming,
+        cryptography, and performance optimization
+        */
+
+        int a = 10;
+        int b = 20;
+
+        System.out.println(~a);
+        System.out.println(a<<b);
+        System.out.println(a&b);
+        System.out.println(a|b);
     }
 }
