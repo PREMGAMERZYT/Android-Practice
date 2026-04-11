@@ -118,12 +118,24 @@ public class MyClass {
         cryptography, and performance optimization
         */
 
-        int a = 10;
-        int b = 20;
+//        int a = 10;
+//        int b = 20;
+//
+//        System.out.println(~a);
+//        System.out.println(a<<b);
+//        System.out.println(a&b);
+//        System.out.println(a|b);
+//
 
-        System.out.println(~a);
-        System.out.println(a<<b);
-        System.out.println(a&b);
-        System.out.println(a|b);
+        //if else statemetion
+
+        int var = 64;
+        if (var > 45) {
+            System.out.println("The Variasble Is Grater Then 45");
+        }else  {
+
+            System.out.println("The Number Is Lesser or equal TO 45");
+        }
+
     }
 }
