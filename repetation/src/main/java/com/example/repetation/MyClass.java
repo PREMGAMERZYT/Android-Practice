@@ -131,6 +131,9 @@ public class MyClass {
 
         int var = 64;
         if (var > 45) {
+            if (a == 8) {
+                System.out.println("Wow this Variable is an 8");
+            }
             System.out.println("The Variasble Is Grater Then 45");
         }else  {
 
