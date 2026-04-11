@@ -145,9 +145,16 @@ public class MyClass {
 
         //for loop ====
 
-        for (int i = 0; i <= 100; i++) {
-            System.out.println(i);
-        }
+//        for (int i = 0; i <= 100; i++) {
+//            System.out.println(i);
+//        }
 
+        //while loop ====
+        int i = 0;
+
+        while (i <= 100) {
+            System.out.println(i);
+            i++;
+        }
     }
 }
