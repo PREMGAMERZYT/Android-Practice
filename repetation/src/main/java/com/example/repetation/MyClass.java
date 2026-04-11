@@ -129,13 +129,14 @@ public class MyClass {
 
         //if else statemetion
 
-        int var = 64;
+        int var = 8;
         if (var > 45) {
-            if (a == 8) {
-                System.out.println("Wow this Variable is an 8");
-            }
+
             System.out.println("The Variasble Is Grater Then 45");
         }else  {
+            if (var == 8) {
+                System.out.println("Wow this Variable is an 8");
+            }
 
             System.out.println("The Number Is Lesser or equal TO 45");
         }
