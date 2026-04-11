@@ -129,16 +129,24 @@ public class MyClass {
 
         //if else statemetion
 
-        int var = 8;
-        if (var > 45) {
+//        int var = 8;
+//        if (var > 45) {
+//
+//            System.out.println("The Variasble Is Grater Then 45");
+//        }else  {
+//            if (var == 8) {
+//                System.out.println("Wow this Variable is an 8");
+//            }
+//
+//            System.out.println("The Number Is Lesser or equal TO 45");
+//        }
 
-            System.out.println("The Variasble Is Grater Then 45");
-        }else  {
-            if (var == 8) {
-                System.out.println("Wow this Variable is an 8");
-            }
+        //loops in java
 
-            System.out.println("The Number Is Lesser or equal TO 45");
+        //for loop ====
+
+        for (int i = 0; i <= 100; i++) {
+            System.out.println(i);
         }
 
     }
