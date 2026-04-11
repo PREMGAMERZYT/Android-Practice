@@ -55,21 +55,40 @@ public class MyClass {
 
         //example = (>,>=,<,<=)
 
-        int marks = 30;
+//        int marks = 30;
+//
+//        if (marks >= 100) {
+//            System.out.println("Excelent");
+//        }else if (marks >= 90 && marks <100) {
+//            System.out.println("Very Good");
+//        }else if (marks >= 70 && marks <90) {
+//            System.out.println("Good");
+//        }else if (marks >= 50 && marks <70) {
+//            System.out.println("Imporve");
+//        }else if (marks >= 35 && marks <50) {
+//            System.out.println("Just Pass");
+//        }else  {
+//            System.out.println("Fail Better Luck Next Time");
+//        }
 
-        if (marks >= 100) {
+        //logical operators
+
+        int marks1 = 30;
+
+        if (marks1 >= 100) {
             System.out.println("Excelent");
-        }else if (marks >= 90 && marks <100) {
+        }else if (marks1 >= 90 && marks1 <100) {
             System.out.println("Very Good");
-        }else if (marks >= 70 && marks <90) {
+        }else if (marks1 >= 70 && marks1 <90) {
             System.out.println("Good");
-        }else if (marks >= 50 && marks <70) {
+        }else if (marks1 >= 50 && marks1 <70) {
             System.out.println("Imporve");
-        }else if (marks >= 35 && marks <50) {
+        }else if (marks1 >= 35 && marks1 <50) {
             System.out.println("Just Pass");
         }else  {
             System.out.println("Fail Better Luck Next Time");
         }
+
 
     }
 }
