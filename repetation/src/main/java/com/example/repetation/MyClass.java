@@ -35,21 +35,41 @@ public class MyClass {
 
         //examle = (==, +=)
 
-        int sum = 0;
+//        int sum = 0;
+//
+//        for (int i = 0; i <=100; i ++) {
+//            sum += i;
+//        }
+//
+//        System.out.println("The sum of 100 is =" + sum);
+//
+//        int count  = 0;
+//        for (int i = 0; i <= 100; i++ ){
+//            count = i;
+//        }
+//
+//        System.out.println("The count is = " + count);
 
-        for (int i = 0; i <=100; i ++) {
-            sum += i;
+
+        //relational operators
+
+        //example = (>,>=,<,<=)
+
+        int marks = 30;
+
+        if (marks >= 100) {
+            System.out.println("Excelent");
+        }else if (marks >= 90 && marks <100) {
+            System.out.println("Very Good");
+        }else if (marks >= 70 && marks <90) {
+            System.out.println("Good");
+        }else if (marks >= 50 && marks <70) {
+            System.out.println("Imporve");
+        }else if (marks >= 35 && marks <50) {
+            System.out.println("Just Pass");
+        }else  {
+            System.out.println("Fail Better Luck Next Time");
         }
-
-        System.out.println("The sum of 100 is =" + sum);
-
-        int count  = 0;
-        for (int i = 0; i <= 100; i++ ){
-            count = i;
-        }
-
-        System.out.println("The count is = " + count);
-
 
     }
 }
