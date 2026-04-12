@@ -20,8 +20,8 @@ public class OOPs {
         //the object is created in class2 file
 
 
-        Class2 c = new Class2();
-        c.methid1();
+//        Class2 c = new Class2();
+//        c.methid1();
     }
 }
 

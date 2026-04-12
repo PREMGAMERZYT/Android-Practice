@@ -168,10 +168,68 @@ public class MyClass {
 
         //functions in java
 
+        /*
+        inherantance in java
 
+        in java we can create classes from another class like this :
+
+        public class program extender employ {
+            private String language;
+
+            //code
+
+            think  i have 2 class
+
+            first = (
+
+                    package com.example.repetation;
+
+                    public class Class2 {
+
+                        private int a;
+                        private int b;
+
+                        public void methid1() {
+                             System.out.println("Hello I am Method one !");
+
+
+                    }
+
+                    }
+            )
+
+            Second class = (
+
+                package com.example.repetation;
+
+                public class ClassEx1{
+
+                     public void method2 () {
+                            System.out.println( );
+                       }
+                }
+            )
+            now if i want to add the valuse of the first class to second  class i dont need to copay and paste
+             i can just use extends like this (
+
+             package com.example.repetation;
+                    public class ClassEx1 extends Class2{
+                         public void method2 () {
+                                System.out.println( );
+                        }
+                    }
+             )
+
+             now all the valuse of class one will be accesable in class 2
+        }
+         */
+
+        Class2 cl = new Class2();
+        ClassEx1  c2 = new ClassEx1();
+        c2.method1();
+        c2.method2();
 
     }
-
 
 
 }
