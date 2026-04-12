@@ -1,6 +1,7 @@
 package com.example.repetation;
 
 import java.util.ArrayList;
+import java.util.Objects;
 
 public class MyClass {
     public static void main(String[] args) {
@@ -244,10 +245,16 @@ public class MyClass {
 //        }
 
         //Java Collections Framework
-        ArrayList prem = new ArrayList();
-        prem.add(0,"o");
-        System.out.println(prem.get(0));
+//        ArrayList prem = new ArrayList();
+//        prem.add(0,"o");
+//        System.out.println(prem.get(0));
 
+
+        //Itreating throough Arraylists
+
+        for (Object o : harry ) {
+            System.out.println("object :" + o);
+        }
 
     }
 
