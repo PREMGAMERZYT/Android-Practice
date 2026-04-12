@@ -224,10 +224,19 @@ public class MyClass {
         }
          */
 
-        Class2 cl = new Class2();
-        ClassEx1  c2 = new ClassEx1();
-        c2.method1();
-        c2.method2();
+//        Class2 cl = new Class2();
+//        ClassEx1  c2 = new ClassEx1();
+//        c2.method1();
+//        c2.method2();
+
+        //arrays
+
+        //arras the in collection of same data type with single address
+
+        //example int[] number = {1,2,3,4,5}
+
+        int[] numbers = {1,2,3,4,5};
+        System.out.println(numbers[0]);
 
     }
 
