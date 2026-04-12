@@ -252,9 +252,16 @@ public class MyClass {
 
         //Itreating throough Arraylists
 
-        for (Object o : harry ) {
-            System.out.println("object :" + o);
+        ArrayList Prem = new ArrayList();
+
+        Prem.add(3);
+        Prem.add("2563");
+        Prem.add(23);
+
+        for (Object o : Prem) {
+            System.out.println("Object =" + o);
         }
+
 
     }
 
