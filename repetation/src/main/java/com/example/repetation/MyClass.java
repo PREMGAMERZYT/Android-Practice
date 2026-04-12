@@ -1,5 +1,7 @@
 package com.example.repetation;
 
+import java.util.ArrayList;
+
 public class MyClass {
     public static void main(String[] args) {
 //        System.out.println("Hellow World");
@@ -235,11 +237,17 @@ public class MyClass {
 
         //example int number[] = {1,2,3,4,5}
 
-        int numbers[] = {10, 20, 30, 40, 50};
-        System.out.println(numbers[0]);
-        for (int i = 0; i < numbers.length; i++) {
-            System.out.println(numbers[i]);
-        }
+//        int numbers[] = {10, 20, 30, 40, 50};
+//        System.out.println(numbers[0]);
+//        for (int i = 0; i < numbers.length; i++) {
+//            System.out.println(numbers[i]);
+//        }
+
+        //Java Collections Framework
+        ArrayList prem = new ArrayList();
+        prem.add(0,"o");
+        System.out.println(prem.get(0));
+
 
     }
 
