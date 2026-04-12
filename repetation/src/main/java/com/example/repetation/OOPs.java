@@ -17,5 +17,11 @@ public class OOPs {
             the opject can be created like this
             prem h = new Prem();
         */
+        //the object is created in class2 file
+
+
+        Class2 c = new Class2();
+        c.methid1();
     }
 }
+
